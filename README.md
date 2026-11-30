@@ -14,7 +14,6 @@ Análise das concessões de benefícios do INSS com diagnóstico de **transtorno
 |---|---:|---:|---:|
 | Concessões por mês (média) | 21.984 | 25.123 | 52.779 |
 | Variação em relação ao pré | — | +14,3% | **+140,1%** |
-| Participação de menores de 18 anos | 6,1% | 13,3% | **18,0%** |
 | Participação de mulheres | 55,4% | 53,9% | 55,1% |
 
 * **O grande aumento veio depois da pandemia.** Durante a pandemia, a média mensal ficou 14,3% acima do pré-pandemia. No pós-pandemia, mais que dobrou (+140,1%).
