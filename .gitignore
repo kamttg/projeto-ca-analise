@@ -1,0 +1,14 @@
+# Dados: os arquivos do INSS são grandes demais para o GitHub (veja o README)
+dados/brutos/*
+dados/tratados/*
+!dados/brutos/.gitkeep
+!dados/tratados/.gitkeep
+
+# Ambiente Python e arquivos temporários
+.venv*/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+~$*
